@@ -1,0 +1,34 @@
+---
+title: "Quarto Render Test"
+author: "Test"
+format:
+  html: default
+  pdf: default
+---
+
+## Introduction
+
+This is a minimal test document for verifying that Quarto can render to HTML and PDF.
+
+### Math
+
+Inline math: $E = mc^2$
+
+Display math:
+
+$$
+\int_0^\infty e^{-x^2} dx = \frac{\sqrt{\pi}}{2}
+$$
+
+### Code Block
+
+```python
+print("Hello from Quarto!")
+```
+
+### Table
+
+| Format | Engine  |
+|--------|---------|
+| HTML   | Pandoc  |
+| PDF    | LaTeX   |

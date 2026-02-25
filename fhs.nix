@@ -2,7 +2,7 @@
   lib,
   pkgs,
   enableJulia ? true,
-  juliaVersion ? "1.10.1",
+  juliaVersion ? "1.12.1",
   enableConda ? false,
   enablePython ? false,
   enableQuarto ? true,
@@ -70,7 +70,7 @@ with lib; let
       libGL
       libcap
       libdrm
-      libgnome-keyring3
+      libgnome-keyring # TODO: Gnome? plasma?
       libgpg-error
       libnotify
       libpng
