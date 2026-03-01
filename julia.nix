@@ -10,6 +10,7 @@
   freetype,
   libGL,
   juliaVersion,
+  pkgs,
 }: let
   versionShas = {
     "1.12.1" = "sha256-fSrdnudO4vErXCaLwZR5TMUupED4aH+6sp22r++/abc=";
@@ -48,22 +49,23 @@
         cp -L ${stdenv.cc.cc.lib}/lib/libstdc++.so.6 $out/lib/julia/
       '';
       dontStrip = true;
-      ldLibraryPath = lib.makeLibraryPath [
-        stdenv.cc.cc
-        zlib
-        glib
-        xorg.libXi
-        xorg.libxcb
-        xorg.libXrender
-        xorg.libX11
-        xorg.libSM
-        xorg.libICE
-        xorg.libXext
-        dbus
-        fontconfig
-        freetype
-        libGL
-      ];
+      ldLibraryPath = with pkgs;
+        lib.makeLibraryPath [
+          stdenv.cc.cc
+          zlib
+          glib
+          libxi
+          libxcb
+          libxrender
+          libx11
+          libsm
+          libice
+          libxext
+          dbus
+          fontconfig
+          freetype
+          libGL
+        ];
     };
   julia = makeStdJulia juliaVersion;
 in
