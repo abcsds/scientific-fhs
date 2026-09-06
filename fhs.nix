@@ -14,7 +14,9 @@
   enableNode ? false,
   commandName ? "scientific-fhs",
   commandScript ? "bash",
-  texliveScheme ? pkgs.texlive.combined.scheme-minimal,
+  # texlive.combined.* schemes are deprecated (removed in nixpkgs 27.05);
+  # texliveMinimal is the same scheme as a top-level attribute.
+  texliveScheme ? pkgs.texliveMinimal,
   extraOutputsToInstall ? ["man" "dev"],
 }:
 with lib; let
