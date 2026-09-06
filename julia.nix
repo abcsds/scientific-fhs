@@ -13,9 +13,14 @@
   pkgs,
 }: let
   versionShas = {
+    "1.12.7" = "sha256-Tn6ed2Y00kg1JQ3mfN45sNSvFbxDLrIGl+a+bCjqaeg=";
+    "1.12.6" = "sha256-u6vzvvGUIanb0kp2fYB2BquF5EQyO1occ//ik/o9B5o=";
     "1.12.5" = "sha256-QbhNcn5Olvvz7Z6S+hlddz0ke5CX9z+taI+LaZdYuuc=";
+    "1.12.4" = "sha256-xXuvF4/hQJJqyxolOW1ILzJa+deQjZsGbS+8DWY5mF0=";
+    "1.12.3" = "sha256-j3vVD3Ryrk66jF323jE0XZzi2hfiK5T/3+YDrKr2uRI=";
     "1.12.2" = "sha256-ptDDnqVzA+vP+nqNRTQpuG6yceFQx8sPWVj+ZZCbSTo=";
     "1.12.1" = "sha256-fSrdnudO4vErXCaLwZR5TMUupED4aH+6sp22r++/abc=";
+    "1.12.0" = "sha256-b4e4/PXvanNx6MedlIrt+guijORER8RG19gucPAVjag=";
     "1.11.6" = "sha256-6Z5S4gKdhFCXxo8jctg2GG8Os/uJep3eC9+e6SUNA9U=";
     "1.11.5" = "sha256-cj6HjGQiIMwCUaDhN1jAWaOJytx/ATdv6vHqc4j+j5w=";
     "1.11.1" = "sha256-zKjRPcRQfk9ioSkyIpMxPuV08wDU3559swt7QcX4qPM=";

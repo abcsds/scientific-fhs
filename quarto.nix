@@ -18,10 +18,10 @@
 }:
 stdenv.mkDerivation (final: {
   pname = "quarto";
-  version = "1.8.27";
+  version = "1.10.18";
   src = fetchurl {
     url = "https://github.com/quarto-dev/quarto-cli/releases/download/v${final.version}/quarto-${final.version}-linux-amd64.tar.gz";
-    sha256 = "sha256-vfaJtViXiaHyHYnDuD147QKpeRTdcC5hcpTyzB6nOH0=";
+    sha256 = "sha256-r60HG1vSLALy0wBpV0MYnTZQ4FN6Uwc+ZUtjDP8rDHM=";
   };
 
   nativeBuildInputs = [
@@ -109,13 +109,13 @@ stdenv.mkDerivation (final: {
       '';
 
     quarto-render-pdf = let
-      tex = texlive.combine {
-        inherit
-          (texlive)
-          scheme-medium
-          framed
-          ;
-      };
+      # texlive.withPackages is the current API; texlive.combine + the
+      # texlive.<pkg> attribute set is the legacy path that follows the
+      # deprecated combined schemes out of nixpkgs.
+      tex = texlive.withPackages (ps: [
+        ps.scheme-medium
+        ps.framed
+      ]);
     in
       runCommand "quarto-render-pdf"
       {

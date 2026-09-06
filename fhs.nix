@@ -2,7 +2,7 @@
   lib,
   pkgs,
   enableJulia ? true,
-  juliaVersion ? "1.12.1",
+  juliaVersion ? "1.12.7",
   enableConda ? false,
   enablePython ? false,
   enableQuarto ? true,

@@ -16,7 +16,7 @@
       packages.x86_64-linux.scientific-fhs = pkgs.callPackage ./fhs.nix {
         enableNVIDIA = false;
         enableGraphical = true;
-        juliaVersion = "1.12.1";
+        juliaVersion = "1.12.7";
       };
       checks.x86_64-linux = {
         inherit (quarto.passthru.tests) quarto-check quarto-render-html quarto-render-pdf;
